@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abrham Mezgebu — Front-End Developer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="#home" class="logo">&lt;<span>Abraham</span>Mez/&gt;</a>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle">
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact" class="nav-contact-mobile">Contact</a>
+        </nav>
+        <label for="nav-toggle" class="hamburger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+        <a href="#contact" class="btn-contact desktop-only">Contact</a>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="greeting">👋 Hello, I'm</p>
+                <h1>Abrham</h1>
+                <h2>Front-End Developer</h2>
+                <p class="description">I'm a student passionate about front-end development. I'm currently learning HTML, CSS, and JavaScript while building responsive and user-friendly websites.</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+                <div class="social-icons">
+                    <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://t.me/abrsh_2026" target="_blank" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="./Images/Developer activity-rafiki (1).png" alt="Developer illustration">
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>Who am I?</h3>
+                    <p>Hi! I'm Abrham, a high school student with a passion for web development. I'm currently learning HTML, CSS, and JavaScript and enjoy building projects that help me improve every day. My goal is to become a full-stack developer and continue exploring new technologies.</p>
+                    <p>I enjoy turning ideas into clean, responsive websites while continuously improving my problem-solving and programming skills. Every project I build teaches me something new, and I believe that consistent practice is the key to becoming a better developer.</p>
+                    <p>Outside of coding, I'm always eager to learn, whether it's discovering modern web technologies, improving my English, or exploring new tools that can help me grow as a developer. I'm excited about the journey ahead and look forward to creating projects that make a positive impact.</p>
+                </div>
+                <div class="skills-card">
+                    <h3>My Skills</h3>
+                    <p class="skills-description">I'm constantly improving my front-end development skills by building projects and practicing every day.</p>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>HTML</span><span>90%</span></div>
+                        <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>CSS</span><span>75%</span></div>
+                        <div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>JavaScript</span><span>20%</span></div>
+                        <div class="skill-bar"><div class="skill-fill" style="width:20%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Responsive Design</span><span>70%</span></div>
+                        <div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Git & GitHub</span><span>30%</span></div>
+                        <div class="skill-bar"><div class="skill-fill" style="width:30%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects" id="projects">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="./Images/calculator.jpg" alt="Screenshot of the calculator project">
+                    <div class="project-card-body">
+                        <h3>Simple Calculator</h3>
+                        <p>A responsive calculator built with HTML, CSS, and JavaScript that performs basic arithmetic operations.</p>
+                        <div class="tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#">View Demo →</a>
+                            <a href="#">GitHub →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="./Images/To-do.jpg" alt="Screenshot of the To-Do App">
+                    <div class="project-card-body">
+                        <h3>To-Do App</h3>
+                        <p>A simple task management application that lets users add, complete, and delete tasks.</p>
+                        <div class="tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#">View Demo →</a>
+                            <a href="#">GitHub →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="./Images/Image-gallery.jpg" alt="Screenshot of the Image Gallery">
+                    <div class="project-card-body">
+                        <h3>Image Gallery</h3>
+                        <p>A responsive image gallery featuring a clean grid layout and a lightbox effect for viewing images in a larger size.</p>
+                        <div class="tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">Responsive</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#">View Demo →</a>
+                            <a href="#">GitHub →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-desc">Have a question, a suggestion, or just want to say hello? Feel free to reach out through any of the platforms below.</p>
+            <div class="contact-links">
+                <a href="mailto:workt9264@gmail.com">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>workt9264@gmail.com</span>
+                </a>
+                <a href="https://t.me/abrsh_2026" target="_blank">
+                    <i class="fa-brands fa-telegram"></i>
+                    <span>Telegram</span>
+                </a>
+                <a href="https://github.com/yourusername" target="_blank">
+                    <i class="fa-brands fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+                <a href="https://linkedin.com/in/abrsh-m-12095b41a" target="_blank">
+                    <i class="fa-brands fa-linkedin"></i>
+                    <span>LinkedIn</span>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Thanks for visiting my portfolio! If you'd like to collaborate, have a question, or just want to say hello, I'd love to hear from you.</p>
+        <p>&copy; 2026 Abrham Mezgebu ❤️ All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
